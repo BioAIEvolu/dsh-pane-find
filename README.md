@@ -1,5 +1,8 @@
 # DSH 分栏查找 · dsh-pane-find
 
+[![Issues](https://img.shields.io/github/issues/BioAIEvolu/dsh-pane-find?style=flat-square)](https://github.com/BioAIEvolu/dsh-pane-find/issues)
+[![Discussions](https://img.shields.io/github/discussions/BioAIEvolu/dsh-pane-find?style=flat-square)](https://github.com/BioAIEvolu/dsh-pane-find/discussions)
+
 在 DSH 桌面或 Web 界面按 **Ctrl+F / ⌘F**，或点击会话右上角、分享按钮左侧的放大镜。**`Ctrl+F` 在面板上次出现的位置打开（位置自动记住）**；**点击放大镜时面板出现在 🔍 下方左侧空白区，与图标同一高度**；**鼠标悬浮在面板边缘（光标变为十字移动箭头）即可拖拽到任意位置，松手后位置记住**。查找条能分别查侧栏、当前对话和右侧扩展面板。打开时会带入已选文字。
 
 ## 查找与定位
@@ -17,6 +20,13 @@
 - 空输入框按 **↑** 取回最近的消息，继续按 ↑ 或 ↓ 浏览历史。每条可恢复最多六个附件。图片使用会话的原图引用。普通文件优先复用当前浏览器已在该会话上传的文件，在内存中合计最多保留 32 个、64 MiB。页面刷新或缓存被淘汰时，选择原文件后会核对文件名、字节数和 SHA-256。超过 64 MiB 的文件可通过宿主输入框手动添加。
 - 在对话图片上悬停，点击 **复制图片** 写入 PNG。按钮会显示复制结果。图片权限受浏览器剪贴板与跨域策略约束。
 - 已完成回答的 **重新生成** 按钮会通过当前会话再发一次对应的提问，原回答保留。附件需要完整恢复才能发送。最后一条已完成回答另有 **继续生成**。已有草稿、附件或会话正在运行时，按钮会保护当前输入。
+
+## 反馈与讨论
+
+- **Bug 与功能建议**：[GitHub Issues](https://github.com/BioAIEvolu/dsh-pane-find/issues/new/choose)（已提供 Bug / Feature 模板）
+- **使用问题与讨论**：[Discussions](https://github.com/BioAIEvolu/dsh-pane-find/discussions)
+- **贡献指南**：[CONTRIBUTING.md](CONTRIBUTING.md)
+- 提交日志或截图前请删除 token、密钥、个人路径和私人会话内容。
 
 ## 本地构建与验证
 
