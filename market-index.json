@@ -29,8 +29,8 @@
         "zh": "分栏查找"
       },
       "description": {
-        "en": "Find-in-page search for DeepSeek Harness: locate text across conversation, sidebar and right panel with Ctrl+F, Chinese/English literal matching, highlight navigation, draggable panel with position memory, adaptive width, theme-aware colors, copy full message, and composer history recall.",
-        "zh": "DeepSeek Harness 页内查找：Ctrl+F 定位对话、侧栏与右栏的可见文本，中英文字面匹配，高亮导航，面板可拖拽并记忆位置，宽度随输入自适应，颜色跟随主题，复制整条消息，输入框历史取回。"
+        "en": "Find-in-page search for DeepSeek Harness: locate text across conversation, sidebar and right panel with Ctrl+F, Chinese/English literal matching, highlight navigation, draggable panel with position memory, adaptive width, theme-aware colors, copy full message, and composer history recall. Bug reports and feature requests are welcome through GitHub Issues; usage questions go to Discussions.",
+        "zh": "DeepSeek Harness 页内查找：Ctrl+F 定位对话、侧栏与右栏的可见文本，中英文字面匹配，高亮导航，面板可拖拽并记忆位置，宽度随输入自适应，颜色跟随主题，复制整条消息，输入框历史取回。欢迎通过 GitHub Issues 提交 Bug 与功能建议，使用问题请到 Discussions。"
       },
       "icon": "https://raw.githubusercontent.com/BioAIEvolu/dsh-pane-find/main/docs/images/icon.svg",
       "homepage": "https://github.com/BioAIEvolu/dsh-pane-find#readme",
@@ -50,6 +50,17 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1796460306,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+          }
+        },
         {
           "version": "0.1.0",
           "publishTimestamp": 1795172981,
